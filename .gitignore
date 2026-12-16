@@ -1,0 +1,18 @@
+node_modules/
+.env
+vid.mp4
+output/
+
+# Local and operating-system files
+.DS_Store
+Thumbs.db
+*.log
+
+@'
+node_modules/
+.env
+.env.*
+!.env.example
+output/
+vid.mp4
+'@ | Set-Content -Encoding ascii .gitignore
