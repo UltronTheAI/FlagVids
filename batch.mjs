@@ -20,7 +20,8 @@ const ffmpeg = "ffmpeg";
 // const CONFIG = { video: "./vid.mp4", fps: 2, columns: 12, rows: 12, tileWidth: 160, tileHeight: 90, reviewThreshold: 0.25 };
 
 // 16×5 — 80 portrait frames, 1920×1080 sheet
-const CONFIG = { video: "./vid.mp4", fps: 2, columns: 16, rows: 5, tileWidth: 120, tileHeight: 216, reviewThreshold: 0.25 };
+const CONFIG = { video: "C:\\Users\\Omen\\Downloads\\Video-43300.mp4", fps: 2, columns: 16, rows: 5, tileWidth: 120, tileHeight: 216, reviewThreshold: 0.25 };
+// const CONFIG = { video: "./vid.mp4", fps: 2, columns: 16, rows: 5, tileWidth: 120, tileHeight: 216, reviewThreshold: 0.25 };
 
 const FRAME_DIR = "./output/frames";
 const SHEET_DIR = "./output/sheets";
