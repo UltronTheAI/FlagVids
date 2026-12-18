@@ -1,5 +1,4 @@
 node_modules/
-.env
 vid.mp4
 output/
 
@@ -10,9 +9,8 @@ Thumbs.db
 
 @'
 node_modules/
-.env
-.env.*
 !.env.example
 output/
 vid.mp4
 '@ | Set-Content -Encoding ascii .gitignore
+config.bat
